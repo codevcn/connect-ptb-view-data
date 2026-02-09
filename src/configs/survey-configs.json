@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "event_name": "stage_1",
+      "event_title": "Khảo sát giai đoạn 1: Sản phẩm và tính năng",
+      "groups": [
+        {
+          "group_name": "product_and_features",
+          "group_title": "Sản phẩm và tính năng"
+        }
+      ]
+    }
+  ]
+}

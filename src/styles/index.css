@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+
+:root {
+  --vcn-submain-cl: #e60076;
+  --vcn-superlight-main-cl: #ffeff7;
+  --vcn-light-main-cl: #ffe2f0;
+  --vcn-main-cl: #e60076;
+  --vcn-secondary-cl: #ff2c99;
+  --vcn-main-hover-cl: #ffaad6;
+  --vcn-dark-main-cl: #ae1564;
+}
+
+@theme {
+  /* Custom Breakpoints */
+  --breakpoint-xs: 376px;
+  --breakpoint-sm: 396px;
+  --breakpoint-sms: 475px;
+  --breakpoint-smd: 662px;
+  --breakpoint-md: 724px;
+  --breakpoint-spmd: 878px;
+  --breakpoint-lg: 970px;
+  --breakpoint-xl: 1025px;
+  --breakpoint-2xl: 1218px;
+  --breakpoint-s2xl: 1256px;
+  --breakpoint-3xl: 1356px;
+  --breakpoint-4xl: 1441px;
+  --breakpoint-5xl: 1590px;
+  --breakpoint-6xl: 1621px;
+
+  /* Custom Colors */
+  --color-main-cl: var(--vcn-main-cl);
+  --color-main-hover-cl: var(--vcn-main-hover-cl);
+  --color-light-main-cl: var(--vcn-light-main-cl);
+  --color-superlight-main-cl: var(--vcn-superlight-main-cl);
+  --color-dark-main-cl: var(--vcn-dark-main-cl);
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-primary: var(--vcn-main-cl);
+  --color-muted: hsl(var(--muted));
+  --color-secondary-cl: var(--vcn-secondary-cl);
+
+  /* Custom Animations */
+  --animate-fade-in: fade-in 0.2s ease-out;
+  --animate-pop-in: pop-in 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  --animate-shimmer: shimmer 2s infinite linear;
+  --animate-ping-slow: ping-slow 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  --animate-bounce-slow: bounce-slow 1.5s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 2s ease-in-out infinite;
+  --animate-slide-up: slide-up 0.3s ease-out;
+
+  /* Set Be Vietnam Pro làm font sans mặc định */
+  --font-sans:
+    'Be_Vietnam_Pro', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, sans-serif;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@utility mobile-touch {
+  @apply transition duration-150 active:scale-95 scale-100;
+}
+
+@utility border-border {
+  @apply border border-gray-200 border-solid shadow;
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility gallery-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility grayscale-range-thumb {
+  @apply appearance-none;
+
+  &::-webkit-slider-thumb {
+    @apply appearance-none bg-main-cl rounded-full cursor-pointer;
+    height: 20px;
+    width: 20px;
+  }
+
+  &::-moz-range-thumb {
+    @apply bg-main-cl rounded-full cursor-pointer;
+    height: 20px;
+    width: 20px;
+  }
+}
+
+.Toastify__toast {
+  width: max-content;
+}
+
+/* React Colorful Hex Picker Custom Styles */
+.NAME-hex-color-picker-wrapper .react-colorful {
+  width: 100%;
+  height: 200px;
+}
+
+.NAME-hex-color-picker-wrapper .react-colorful__saturation {
+  border-radius: 8px 8px 0 0;
+  border-bottom: none;
+}
+
+.NAME-hex-color-picker-wrapper .react-colorful__hue {
+  height: 16px;
+  border-radius: 0 0 8px 8px;
+  margin-top: 8px;
+}
+
+.NAME-hex-color-picker-wrapper .react-colorful__pointer {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.NAME-hex-color-picker-wrapper .react-colorful__hue-pointer {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
